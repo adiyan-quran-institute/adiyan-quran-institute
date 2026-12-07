@@ -1,16 +1,19 @@
-## Hi there 👋
+# Adiyan Quran Institute
 
-<!--
-**adiyan-quran-institute/adiyan-quran-institute** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A bilingual, responsive MVP website built with Next.js and TypeScript.
 
-Here are some ideas to get you started:
+## Run locally
+1. Install Node.js 20 or later.
+2. Run `npm install`.
+3. Run `npm run dev`.
+4. Open http://localhost:3000.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Deploy
+Import this repository into Vercel. Framework preset: Next.js. Build command: `npm run build`.
+
+## Notes
+- The language switcher currently switches the homepage copy between English and Bangla.
+- WhatsApp contact uses the number supplied for the academy.
+- Pricing is intentionally enquiry-based; no unconfirmed fees are displayed.
+- Booking currently directs visitors to WhatsApp. A secure booking database and student/teacher/admin portals are planned for later MVP phases.
+- No payment gateway or student data collection is active in this starter.
