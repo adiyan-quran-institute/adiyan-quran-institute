@@ -143,6 +143,50 @@ export default function Home() {
             </a>
           </div>
         </div>
+      <section className="founder-section section-shell" id="founder">
+        <div className="section-index">FOUNDER <span>/</span> OUR LEADERSHIP</div>
+
+        <div className="founder-grid">
+          <div className="founder-photo-wrap">
+            <div className="founder-photo-frame">
+              <img
+                src="/founder.png"
+                alt="Hafiz Md Shihab Uddin Joy, Founder of Adiyan Quran Institute"
+                className="founder-photo"
+              />
+            </div>
+            <div className="founder-photo-stamp">FOUNDER<br />& DIRECTOR</div>
+          </div>
+
+          <div className="founder-content">
+            <p className="eyebrow-gold">A MESSAGE FROM OUR FOUNDER</p>
+            <h2>
+              {t("Meet our founder.","আমাদের প্রতিষ্ঠাতার পরিচয়।")}
+            </h2>
+
+            <h3>Hafiz Md Shihab Uddin Joy</h3>
+            <span className="founder-role">Founder & Director</span>
+
+            <p>
+              {t(
+                "As a Hafiz of the Holy Quran and an experienced Hifz teacher, I believe every learner deserves patient guidance, quality Quran education and a supportive learning environment.",
+                "পবিত্র কুরআনের একজন হাফেজ ও অভিজ্ঞ হিফজ শিক্ষক হিসেবে আমি বিশ্বাস করি, প্রত্যেক শিক্ষার্থীর জন্য প্রয়োজন ধৈর্যশীল দিকনির্দেশনা, মানসম্মত কুরআন শিক্ষা এবং সহায়ক শিক্ষার পরিবেশ।"
+              )}
+            </p>
+
+            <p>
+              {t(
+                "My vision is to make authentic and personal Quran learning accessible to students and families around the world.",
+                "বিশ্বের বিভিন্ন প্রান্তের শিক্ষার্থী ও পরিবারের কাছে বিশুদ্ধ ও ব্যক্তিগত কুরআন শিক্ষা পৌঁছে দেওয়াই আমার লক্ষ্য।"
+              )}
+            </p>
+
+            <div className="founder-signature">
+              <span>Hafiz Md Shihab Uddin Joy</span>
+              <small>FOUNDER · ADIYAN QURAN INSTITUTE</small>
+            </div>
+          </div>
+        </div>
       </section>
 
       <section className="programme-section" id="courses">
