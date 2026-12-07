@@ -35,6 +35,7 @@ export default function Home() {
 
         <nav className="desktop-nav">
           <a href="#about">{t("Our Story","আমাদের পরিচয়")}</a>
+          <a href="#founder">{t("Founder","প্রতিষ্ঠাতা")}</a>
           <a href="#courses">{t("Courses","কোর্স")}</a>
           <a href="#teachers">{t("Teachers","শিক্ষক")}</a>
           <a href="#pricing">{t("Pricing","ফি")}</a>
@@ -44,7 +45,7 @@ export default function Home() {
           <button className="language-switch" onClick={() => setBn(!bn)}>
             {bn ? "EN" : "বাংলা"}
           </button>
-          <a className="nav-contact" href={wa} target="_blank">
+          <a className="nav-contact" href={wa} target="_blank" rel="noreferrer">
             WhatsApp <span>↗</span>
           </a>
         </div>
@@ -143,25 +144,31 @@ export default function Home() {
             </a>
           </div>
         </div>
+      </section>
+
+      {/* Founder Profile */}
       <section className="founder-section section-shell" id="founder">
-        <div className="section-index">FOUNDER <span>/</span> OUR LEADERSHIP</div>
+        <div className="section-index">02 <span>/</span> OUR FOUNDER</div>
 
         <div className="founder-grid">
           <div className="founder-photo-wrap">
             <div className="founder-photo-frame">
               <img
                 src="/founder.png"
-                alt="Hafiz Md Shihab Uddin Joy, Founder of Adiyan Quran Institute"
+                alt="Hafiz Md Shihab Uddin Joy, Founder and Director"
                 className="founder-photo"
               />
             </div>
-            <div className="founder-photo-stamp">FOUNDER<br />& DIRECTOR</div>
+            <div className="founder-photo-stamp">
+              FOUNDER<br />& DIRECTOR
+            </div>
           </div>
 
           <div className="founder-content">
             <p className="eyebrow-gold">A MESSAGE FROM OUR FOUNDER</p>
+
             <h2>
-              {t("Meet our founder.","আমাদের প্রতিষ্ঠাতার পরিচয়।")}
+              {t("A vision built around the Quran.","কুরআনকে ঘিরেই আমাদের স্বপ্ন।")}
             </h2>
 
             <h3>Hafiz Md Shihab Uddin Joy</h3>
@@ -191,7 +198,7 @@ export default function Home() {
 
       <section className="programme-section" id="courses">
         <div className="section-shell">
-          <div className="section-index">02 <span>/</span> LEARNING PATHWAYS</div>
+          <div className="section-index">03 <span>/</span> LEARNING PATHWAYS</div>
 
           <div className="programme-heading">
             <div>
@@ -220,7 +227,7 @@ export default function Home() {
                   <p>{description}</p>
                 </div>
 
-                <a href={wa} target="_blank" aria-label={`Ask about ${title}`}>
+                <a href={wa} target="_blank" rel="noreferrer" aria-label={`Ask about ${title}`}>
                   ASK ABOUT THIS COURSE <span>↗</span>
                 </a>
               </article>
@@ -230,7 +237,7 @@ export default function Home() {
       </section>
 
       <section className="teacher-section section-shell" id="teachers">
-        <div className="section-index">03 <span>/</span> YOUR TEACHERS</div>
+        <div className="section-index">04 <span>/</span> YOUR TEACHERS</div>
 
         <div className="teacher-grid">
           <div className="teacher-art">
@@ -254,7 +261,7 @@ export default function Home() {
                 "যোগ্য পুরুষ ও মহিলা কুরআন শিক্ষকদের মধ্য থেকে বেছে নিন। শিক্ষকদের প্রোফাইলে থাকবে যোগ্যতা, অভিজ্ঞতা, ভাষা ও তিলাওয়াতের নমুনা।"
               )}
             </p>
-            <a className="under-link" href={wa} target="_blank">
+            <a className="under-link" href={wa} target="_blank" rel="noreferrer">
               ASK ABOUT OUR TEACHERS <span>↗</span>
             </a>
           </div>
@@ -264,7 +271,7 @@ export default function Home() {
       <section className="pricing-section" id="pricing">
         <div className="section-shell pricing-grid">
           <div className="pricing-copy">
-            <div className="section-index">04 <span>/</span> A CLEAR PLAN</div>
+            <div className="section-index">05 <span>/</span> A CLEAR PLAN</div>
             <p className="eyebrow-gold">CONSISTENT LEARNING</p>
             <h2>
               {t("A steady rhythm for meaningful progress.","অর্থবহ অগ্রগতির জন্য নিয়মিত শেখা।")}
@@ -275,7 +282,7 @@ export default function Home() {
                 "আমাদের সাধারণ ব্যবস্থায় সপ্তাহে পাঁচ দিন ৩০ মিনিটের ব্যক্তিগত ক্লাস রয়েছে। কোর্সভিত্তিক মাসিক ফি ও সময় জানতে যোগাযোগ করুন।"
               )}
             </p>
-            <a className="btn-primary" href={wa} target="_blank">
+            <a className="btn-primary" href={wa} target="_blank" rel="noreferrer">
               {t("Ask for course fees","কোর্সের ফি জানুন")} ↗
             </a>
           </div>
@@ -318,11 +325,11 @@ export default function Home() {
           </div>
 
           <div className="trial-cta">
-            <a className="btn-dark" href={wa} target="_blank">
+            <a className="btn-dark" href={wa} target="_blank" rel="noreferrer">
               BOOK YOUR FREE TRIAL <span>↗</span>
             </a>
             <span>
-              Prefer to talk first? <a href={wa} target="_blank">Chat on WhatsApp</a>
+              Prefer to talk first? <a href={wa} target="_blank" rel="noreferrer">Chat on WhatsApp</a>
             </span>
           </div>
         </div>
@@ -342,9 +349,10 @@ export default function Home() {
 
           <div className="footer-nav">
             <a href="#about">Our Story</a>
+            <a href="#founder">Founder</a>
             <a href="#courses">Courses</a>
             <a href="#teachers">Teachers</a>
-            <a href={wa} target="_blank">WhatsApp</a>
+            <a href={wa} target="_blank" rel="noreferrer">WhatsApp</a>
           </div>
         </div>
 
