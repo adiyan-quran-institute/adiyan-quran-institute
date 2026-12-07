@@ -571,3 +571,119 @@ button { font: inherit; cursor: pointer; }
   .footer-lower { flex-wrap: wrap; gap: 12px; font-size: 7px; }
   .footer-lower span:nth-child(2) { order: 3; width: 100%; }
 }
+/* Founder Profile */
+
+.founder-section {
+  padding-top: 100px;
+  padding-bottom: 110px;
+}
+
+.founder-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 80px;
+  align-items: center;
+  margin-top: 45px;
+}
+
+.founder-photo-wrap {
+  position: relative;
+  max-width: 420px;
+  margin: auto;
+  width: 100%;
+}
+
+.founder-photo-frame {
+  padding: 12px;
+  border: 1px solid #c5a66a;
+  background: #f5f0e6;
+}
+
+.founder-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center;
+}
+
+.founder-photo-stamp {
+  position: absolute;
+  right: -25px;
+  bottom: 28px;
+  background: #171714;
+  color: #d8bd83;
+  padding: 18px 22px;
+  font-size: 11px;
+  line-height: 1.8;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+.founder-content h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(34px, 4vw, 52px);
+  line-height: 1.2;
+  margin: 12px 0 25px;
+}
+
+.founder-content h3 {
+  font-size: 23px;
+  margin-bottom: 7px;
+}
+
+.founder-role {
+  display: block;
+  color: #a1844d;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+
+.founder-content > p:not(.eyebrow-gold) {
+  line-height: 1.9;
+  margin-bottom: 17px;
+  color: #77736a;
+}
+
+.founder-signature {
+  border-top: 1px solid #d8cfbd;
+  margin-top: 30px;
+  padding-top: 20px;
+}
+
+.founder-signature span {
+  display: block;
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 20px;
+  color: #a1844d;
+}
+
+.founder-signature small {
+  display: block;
+  margin-top: 8px;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 768px) {
+  .founder-section {
+    padding-top: 65px;
+    padding-bottom: 70px;
+  }
+
+  .founder-grid {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .founder-photo-wrap {
+    max-width: 330px;
+  }
+
+  .founder-photo-stamp {
+    right: -10px;
+  }
+               }
